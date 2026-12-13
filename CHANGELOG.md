@@ -1,7 +1,56 @@
 Changelog
 =========
 
-Release X.Y.0 carries report edition vX.Y. Newest first.
+Release X.Y.0 uses edition vX.Y. Patch releases use vX.Y.Z. Newest first.
+
+Earlier entries describe their own editions. Use the latest report for
+current recommendations, prices, availability and setup steps.
+
+
+1.12.1 - 2026-12-13
+-------------------
+
+  - Require a field check of the exact 6 GHz-only profile on every
+    eligible node. Distinguish management support from measured roaming.
+  - Add the RT-BE92U over an ECB7250 bridge as the 22nd design.
+    Separate Ethernet rates, client throughput and bridge capacity.
+  - Clarify the first wireless MLO hop, wired discovery, shared radio
+    settings and the effect of a mesh-wide backhaul band change.
+  - Check recovery access and backups before any change. Require
+    evidence for every mandatory service and chosen workload limit.
+  - Standardize TCP units, probe targets and repeat trials. Check both
+    roaming transitions, authenticated DoT, private reads and fresh leases.
+  - Update US listings, the ASUS price source and both Flint builds.
+    Include the first-hop FAQ and Samba permissions in 107 references.
+  - Expand field tests to three pages and move the worksheet to page 20.
+    Use standard PDF layout to avoid version-dependent linearization
+    warnings. Refresh links, page references, digest and release checks.
+  - Keep earlier entries intact. The 1.12.0 comparison used examples
+    for several third-party roles. Its count was not a one-to-one map
+    of every earlier variant.
+
+
+1.12.0 - 2026-12-12
+-------------------
+
+  - Preserve the original 20 scenarios and add a wired ZenWiFi BT6.
+    Show physical port roles, actual US pack sizes and dated prices.
+  - Make direct PC wiring the first check for a fixed client. Keep a
+    matched RT-BE92U as the preferred node when the room needs Wi-Fi.
+  - Separate candidate support from site acceptance. Remove weighted
+    cost bins, assumed wireless failures and comparative speed guarantees.
+  - Correct mixed-model MLO, 6 GHz client access, optional managed AP
+    deployments, PoE budgets and model-specific Flint firmware guidance.
+  - Correct BN12 US availability. Separate manufacturer sales notices,
+    FCC conditional approval, device authorization and update waivers.
+  - Replace the Cat6 distance guarantee and fixed relay penalty with
+    qualified cabling guidance and an explicit two-hop model.
+  - Back up before changes. Separate client DNS from upstream DoT,
+    DHCP options from renewed leases, and wired rates from goodput.
+  - Add 105 linked sources, copyable fish commands, a printable worksheet
+    on page 19 and revised internal navigation.
+  - Refresh README verification steps, PDF byte count and digest.
+    Preserve the MIT license and prior release entries.
 
 
 1.11.0 - 2026-11-21
