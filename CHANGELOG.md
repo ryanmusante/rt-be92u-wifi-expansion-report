@@ -1,190 +1,196 @@
-Changelog
-=========
+# Changelog
 
-Release X.Y.0 uses edition vX.Y. Patch releases use vX.Y.Z. Newest first.
+This changelog follows [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/).
+The RT-BE92U Wi-Fi report uses vX.Y for X.Y.0 releases and vX.Y.Z for patches.
 
-Earlier entries describe their own editions. Use the latest report for
-current recommendations, prices, availability and setup steps.
+## Documentation corrections - 2026-12-16
 
+### Verification and field tests
 
-1.12.1 - 2026-12-13
--------------------
+- Replaced the secondary chipset reference with Wi-Fi Alliance certificate WFA126057 and distinguished the reference design from installed hardware.
+- Updated US listing dates and clarified which checks rely on indexed FCC and firmware records.
+- Restricted the Samba read test to an explicit local account and one known file. Excluded inherited password sources for that command.
+- Added [examples for incomplete evidence](README.md#decide-when-the-evidence-is-incomplete), firewall scope and roaming timing limits.
+- Replaced handwriting fields and checkboxes with a [worked trial](wifi-expansion-report-v1.12.1.pdf#page=20). The example shows why a faster connection can still leave a required service unverified. Retained 20 pages, 107 references and 22 designs.
 
-  - Require a field check of the exact 6 GHz-only profile on every
-    eligible node. Distinguish management support from measured roaming.
-  - Add the RT-BE92U over an ECB7250 bridge as the 22nd design.
-    Separate Ethernet rates, client throughput and bridge capacity.
-  - Clarify the first wireless MLO hop, wired discovery, shared radio
-    settings and the effect of a mesh-wide backhaul band change.
-  - Check recovery access and backups before any change. Require
-    evidence for every mandatory service and chosen workload limit.
-  - Standardize TCP units, probe targets and repeat trials. Check both
-    roaming transitions, authenticated DoT, private reads and fresh leases.
-  - Update US listings, the ASUS price source and both Flint builds.
-    Include the first-hop FAQ and Samba permissions in 107 references.
-  - Expand field tests to three pages and move the worksheet to page 20.
-    Use standard PDF layout to avoid version-dependent linearization
-    warnings. Refresh links, page references, digest and release checks.
-  - Keep earlier entries intact. The 1.12.0 comparison used examples
-    for several third-party roles. Its count was not a one-to-one map
-    of every earlier variant.
+### Added
 
+- Added a [V2 median example](README.md#calculate-the-trial-medians) in report order, download first. The commands run the upload first.
+- Linked the MT7925 certificate, radio limits and [Linux PCI identifiers](README.md#field-notes-for-cachyos).
+- Documented [FCC waiver and approval dates](README.md#check-the-us-model-before-ordering). Product-line approval alone cannot confirm a device grant.
 
-1.12.0 - 2026-12-12
--------------------
+### Changed
 
-  - Preserve the original 20 scenarios and add a wired ZenWiFi BT6.
-    Show physical port roles, actual US pack sizes and dated prices.
-  - Make direct PC wiring the first check for a fixed client. Keep a
-    matched RT-BE92U as the preferred node when the room needs Wi-Fi.
-  - Separate candidate support from site acceptance. Remove weighted
-    cost bins, assumed wireless failures and comparative speed guarantees.
-  - Correct mixed-model MLO, 6 GHz client access, optional managed AP
-    deployments, PoE budgets and model-specific Flint firmware guidance.
-  - Correct BN12 US availability. Separate manufacturer sales notices,
-    FCC conditional approval, device authorization and update waivers.
-  - Replace the Cat6 distance guarantee and fixed relay penalty with
-    qualified cabling guidance and an explicit two-hop model.
-  - Back up before changes. Separate client DNS from upstream DoT,
-    DHCP options from renewed leases, and wired rates from goodput.
-  - Add 105 linked sources, copyable fish commands, a printable worksheet
-    on page 19 and revised internal navigation.
-  - Refresh README verification steps, PDF byte count and digest.
-    Preserve the MIT license and prior release entries.
+- Confirmed RT-BE92U build `3.0.0.6.102_40497` and distinguished per-node wired priority from mandatory Ethernet backhaul.
+- Separated Internet Speedtest from LAN measurements and [PC limits from bridge limits](README.md#which-link-limits-the-result) in V8.
+- Clarified Samba credentials, DHCP renewal evidence and the control test for the 2,500 Mb/s bridge target. Distinguished radio events from successful replies during roaming.
+- Updated [PDF verification](README.md#verify-the-document) for v1.12.1. Retained all 22 designs. Prices and availability reflect the dates shown.
 
+### Security
 
-1.11.0 - 2026-11-21
--------------------
+- Added WPS checks after pairing and rollback on page 9. Explained how to [troubleshoot discovery](README.md#pairing-and-recovery-on-page-9) without weakening security.
 
-  - report: the U7 Pro price cell adds Ubiquiti's $189 ui.com listing
-    beside the $200 SHI MSRP that figures 7 and 8 plot; the method note
-    dates that listing to 2026-11-21
-  - report: the MoCA row gives a marked inference, that AiMesh sees the
-    adapter pair as an Ethernet link, in place of an owner report
-  - report: the Flint 3 row cites RTINGS for range only
-  - docs: ship the report as wifi-expansion-report-v1.11.pdf; README
-    revision, checksum and check-date note
+## Documentation corrections - 2026-12-15
 
+### Added
 
-1.10.0 - 2026-11-21
--------------------
+- Added a baseline test for the weak spot, backup steps for reused nodes and [managed access point recovery](README.md#if-two-managed-access-points-replace-asus-wi-fi).
+- Restored worksheet fields for ISP plan and node location. Separated raw readings from medians.
 
-  - report: GL.iNet firmware 4.9 and later take a custom DoT or DoH
-    server in the admin panel, so the DoT fit is a full match and a
-    Flint rebuild no longer needs SSH for it (section 5.3, U14)
-  - report: the USB share row names GL.iNet's Network Storage app and
-    drops an SMB version GL.iNet does not document
-  - report: n/c for the Flint 4's cost means it is not on US sale,
-    matching its $299 pre-order in figures 7 and 8; its mode row reads
-    "A model with no FCC authorization"
-  - report: date the TechRadar pick by its 2026-11-21 check instead of
-    a guide update date
-  - docs: ship the report as wifi-expansion-report-v1.10.pdf; README
-    revision and checksum
+### Changed
 
+- Updated the US BQ16 Pro one-pack price, chart and matrix.
+- Clarified gateway and radio settings, MLO compatibility, 6 GHz access, roaming gaps and DHCP leases.
 
-1.9.0 - 2026-11-21
-------------------
+### Fixed
 
-  - report: reviews, specifications, firmware and regulatory notices
-    checked again on 2026-11-21; prices stay the October snapshots; the
-    verdict and figure 6 are unchanged
-  - report: ZenWiFi BT8 rated 8,643 Mb/s (3x3) and UniFi Dream Router 7
-    5,700 Mb/s (2x2) at 6 GHz, as their vendors list them; both join
-    figure 5 and the BT8 joins figure 8
-  - report: R3 rationale says ASUS lists 802.11k/v support for AiMesh
-    instead of calling its roaming proprietary
-  - report: ASUS router lines hold FCC conditional approval to
-    2028-03-06 and update waivers run to at least 2029-01-01 (U9, U12);
-    the BN12 has shipped outside the US since 2026-10-21, with no US
-    launch date
-  - report: GL.iNet firmware 4.10 adds VLANs to the admin panel and
-    GL.iNet Mesh (sections 5.3 and 12, U13, U14); the Flint 3 pair now
-    passes R3
-  - report: the Flint 4 is held back by having no FCC authorization, not
-    by its announcement date; in AP or WDS mode the Flint 3 admin panel
-    moves to its DHCP address instead of becoming unreachable
-  - report: U8 cites ui.com for the UDR7's missing USB port; n/c also
-    marks the Flint 4's cost; TechRadar guide date updated
-  - docs: ship the report as wifi-expansion-report-v1.9.pdf; README
-    revision, checksum and check dates
+- Repaired table wrapping, monospace text and navigation in the 20-page report. Tagged headings, tables, figures, links and commands.
 
+### Security
 
-1.8.0 - 2026-10-29
-------------------
+- Distinguished Strict from Opportunistic DNS over TLS (DoT) and explained the limits of cached replies.
+- Flagged the GoodCloud advisory for previously deployed Flint devices.
 
-  - report: state the price bands behind the cost tokens and rate the
-    Flint 4's cost n/c (not on US sale); figure 6 is unchanged
-  - report: back up in P4 as rt-be92u-ssh-audit does, with an nvram show
-    snapshot and the GUI's Save setting; a bare nvram save writes nothing
-  - report: name AP and Media Bridge mode in the R3 remedy instead of
-    "bridged", since an AiMesh node bridges too
-  - docs: ship the report as wifi-expansion-report-v1.8.pdf; README
-    revision and checksum; CHANGELOG bullets take the "- " marker
+## 1.12.1 - 2026-12-13
 
+### Added
 
-1.7.0 - 2026-10-08
-------------------
+- Added the RT-BE92U over an ECB7250 bridge as the 22nd design. Separated port speeds, bridge capacity and client throughput.
+- Expanded field tests to three pages and moved the original worksheet to page 20. The current edition uses a worked example there.
 
-  - report: ASUS RT-BE90U, ZenWiFi BQ16 Pro, ZenWiFi BE5000 Pro, RT-BE82U
-    and RT-BE58 Go assessed as AiMesh nodes in sections 1, 4, 6.2, 7 and 12
-  - report: decision matrix and figure 6 extended to twenty options;
-    figures 5, 7 and 8 add the new radios and prices
-  - report: RT-BE90U named the 2.5G alternate and the cheaper equal where
-    backhaul is 2.5G either way; risks U15 and U16 added, U12 updated
-  - report: figure 5 scope, figure 6 hatching rule and the LOW cost token
-    worded to match what they show
-  - docs: README counts, page count, price dates and checksum
+### Changed
 
+- Required recovery access, backups and evidence for each service and workload limit.
+- Required a 6 GHz-only test per eligible node and roaming measurements in both directions.
+- Clarified the first wireless MLO hop, wired discovery, shared radio settings and mesh-wide backhaul changes.
+- Standardized TCP units, targets and trials. Specified checks for authenticated DNS, private share reads and lease renewals.
+- Updated US listings and both Flint builds. Expanded the references to 107.
 
-1.6.0 - 2026-10-03
-------------------
+## 1.12.0 - 2026-12-12
 
-  - report: contents with page numbers, sections 1.1 and 1.2, figure 8,
-    the requirement-to-check table and the risk timing column
-  - report: glossary corrected, worksheet notes and outcome line, every
-    figure referenced from the prose that owns it
-  - report: author, dates, page labels, XMP and linearization pinned;
-    repeat builds byte-identical
-  - docs: README, CHANGELOG and MIT LICENSE added
+### Added
 
+- Added wired ZenWiFi BT6 to the 20 earlier scenarios. Grouped some third-party roles by example.
+- Added port assignments, US pack sizes, dated prices, 105 sources, fish commands and a printable worksheet on page 19.
 
-1.5.0 - 2026-10-03
-------------------
+### Changed
 
-  - report: sources and all 129 citation markers removed; at-a-glance
-    panel, port, airtime and ranking figures and the worksheet added
-  - report: BN12 and Flint 4 US availability corrected to conditional
-    approval
+- Prioritized direct Ethernet for a fixed PC and a matched RT-BE92U for room-wide Wi-Fi.
+- Separated device support from local acceptance. Distinguished client DNS from upstream DoT, DHCP settings from renewed leases and link rates from throughput.
+- Replaced fixed Cat6 distance and relay assumptions with cabling guidance and a two-hop model.
 
+### Removed
 
-1.4.0 - 2026-10-03
-------------------
+- Removed weighted cost bands, assumed wireless failures and comparative speed guarantees.
 
-  - report: GL.iNet Flint 3 and Flint 4 assessed as routers rather than
-    nodes, with the US router rule as a new unknown
+### Fixed
 
+- Corrected mixed-model MLO, 6 GHz access, managed access point power budgets and model-specific Flint firmware guidance.
+- Corrected BN12 US availability and distinguished sales notices, conditional approvals, device grants and update waivers.
 
-1.3.0 - 2026-10-03
-------------------
+## 1.11.0 - 2026-11-21
 
-  - report: re-read fixes, citation markers bound to their words
+### Changed
 
+- Listed Ubiquiti’s $189 U7 Pro price beside SHI’s $200 MSRP. Figures 7 and 8 used $200.
+- Labeled AiMesh recognition of a MoCA bridge as an inference. Limited the Flint 3 citation from RTINGS to range.
 
-1.2.0 - 2026-10-02
-------------------
+## 1.10.0 - 2026-11-21
 
-  - report: Cat6 10G reach corrected to 37 m assured, 55 m typical; text
-    tightened; decision and price figures and three tables added
+### Changed
 
+- Documented custom DoT and DoH in the GL.iNet 4.9 admin panel, eliminating the need for SSH. Identified the Network Storage app.
+- Distinguished the Flint 4’s $299 US preorder from retail availability.
 
-1.1.0 - 2026-10-01
-------------------
+### Removed
 
-  - report: corrections from the first read
+- Removed an unsupported SMB version claim.
 
+## 1.9.0 - 2026-11-21
 
-1.0.0 - 2026-10-01
-------------------
+### Added
 
-  - report: first issue
+- Added 6 GHz ratings for ZenWiFi BT8 (8,643 Mb/s, 3×3) and UniFi Dream Router 7 (5,700 Mb/s, 2×2).
+- Recorded ASUS conditional approval through 2028-03-06 and the qualifying update waiver through at least 2029-01-01.
+
+### Changed
+
+- Kept October prices. Recorded BN12 shipments outside the US from 2026-10-21 and unresolved Flint 4 authorization.
+- Updated R3 for ASUS 802.11k/v and GL.iNet 4.10 mesh support. Documented VLAN controls and the Dream Router 7’s lack of USB.
+
+### Fixed
+
+- Clarified that DHCP assigns the Flint 3 management address in AP and WDS modes.
+
+## 1.8.0 - 2026-10-29
+
+### Changed
+
+- Defined cost bands and marked the Flint 4 unavailable for US purchase.
+- Clarified P4 backups and distinguished AP and Media Bridge modes from AiMesh bridging. Use the [current backup instructions](README.md#run-a-reversible-trial) before changes.
+
+## 1.7.0 - 2026-10-08
+
+### Added
+
+- Expanded the matrix to 20 options with RT-BE90U, ZenWiFi BQ16 Pro, ZenWiFi BE5000 Pro, RT-BE82U and RT-BE58 Go.
+- Identified RT-BE90U as a lower-cost alternative on 2.5 Gb/s backhaul and added risks U15 and U16.
+
+## 1.6.0 - 2026-10-03
+
+### Added
+
+- Added page references, figure 8, a requirements table, risk timing and a worksheet outcome field.
+- Added the README, changelog and MIT license.
+
+### Fixed
+
+- Corrected the glossary and made repeat PDF builds byte-identical.
+
+## 1.5.0 - 2026-10-03
+
+### Added
+
+- Added the overview, worksheet and figures comparing ports, airtime and rankings.
+
+### Removed
+
+- Removed the source list and 129 citation markers from this edition.
+
+### Fixed
+
+- Qualified the US availability claims for BN12 and Flint 4.
+
+## 1.4.0 - 2026-10-03
+
+### Added
+
+- Evaluated Flint 3 and Flint 4 as routers and flagged US regulatory uncertainty.
+
+## 1.3.0 - 2026-10-03
+
+### Fixed
+
+- Kept citation markers beside the claims they supported.
+
+## 1.2.0 - 2026-10-02
+
+### Added
+
+- Added decision and price figures and three comparison tables.
+
+### Changed
+
+- Revised the 10 Gb/s Cat6 estimates to 37 m and 55 m. Version 1.12.0 superseded those fixed distances.
+
+## 1.1.0 - 2026-10-01
+
+### Fixed
+
+- Incorporated corrections from the first review.
+
+## 1.0.0 - 2026-10-01
+
+### Added
+
+- Published the first Wi-Fi expansion report.
